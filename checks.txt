@@ -1,0 +1,39 @@
+PASS  trailer: 1280x544                                                        1280x544
+PASS  trailer: H.264 video, AAC audio                                          h264/aac
+PASS  trailer: 24 fps                                                          24/1
+PASS  trailer: yuv420p so it plays everywhere                                  yuv420p
+PASS  trailer: length matches the edit list (53.0 s)                           53.00 s
+PASS  trailer: stereo, 48 kHz                                                  2 ch 48000 Hz
+PASS  trailer: loudness -16 LUFS (+/- 1)                                       -16.3 LUFS
+PASS  trailer: peaks under -1 dBFS                                             -1.4 dBFS
+PASS  trailer: small enough to stream (under 12 MB)                            10.0 MB
+PASS  vertical: 1080x1920                                                      1080x1920
+PASS  vertical: H.264 video, AAC audio                                         h264/aac
+PASS  vertical: 24 fps                                                         24/1
+PASS  vertical: yuv420p so it plays everywhere                                 yuv420p
+PASS  vertical: length matches the edit list (29.4 s)                          29.50 s
+PASS  vertical: stereo, 48 kHz                                                 2 ch 48000 Hz
+PASS  vertical: loudness -16 LUFS (+/- 1)                                      -16.0 LUFS
+PASS  vertical: peaks under -1 dBFS                                            -2.4 dBFS
+PASS  vertical: small enough to stream (under 12 MB)                           9.9 MB
+PASS  trailer: every source range is inside the film
+PASS  trailer: no footage used twice
+PASS  trailer: no shot shorter than 0.8 s except the one marked as a jolt cut  shortest 0.9 s
+PASS  vertical: every crop sits inside the 1920 px frame without clamping
+PASS  vertical: under 30 seconds                                               29.4167 s
+PASS  edl: one event per picture clip                                          13 events
+PASS  edl: source length equals record length on every event
+PASS  edl: record times never overlap and never run backwards
+PASS  shot list: one row per timeline item                                     17 rows
+PASS  captions: sorted and not overlapping                                     4 cues
+PASS  captions: at most 2 lines of 42 characters
+PASS  captions: reading speed 20 characters a second or less                   fastest 8.8
+PASS  captions: each stays up 0.7 s or longer
+PASS  captions: all inside the video
+PASS  captions: the web file (VTT) has the same cues
+PASS  credit line is in the end card, repo and page
+PASS  page: says it is a concept demo
+PASS  page: no prices
+PASS  page: no em dashes
+
+37 of 37 checks pass
