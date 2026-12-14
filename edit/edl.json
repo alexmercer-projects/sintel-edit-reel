@@ -1,0 +1,39 @@
+{
+  "source": {
+    "title": "Sintel (2010)",
+    "credit": "(c) copyright Blender Foundation | durian.blender.org",
+    "license": "CC BY 3.0",
+    "file": "src/sintel1080.mkv",
+    "fps": 24
+  },
+  "trailer": [
+    {"type": "card", "dur": 2.6, "text": "IN THE COLD, A HUNTER."},
+    {"type": "clip", "start": 81.5, "dur": 3.6, "note": "Wide snow plain, mountains. Sets the loneliness before anyone speaks."},
+    {"type": "clip", "start": 62.2, "dur": 2.5, "note": "Close on her face in the snow. First look at the lead."},
+    {"type": "clip", "start": 142.6, "dur": 3.0, "note": "Campfire close-up. Her line 'A dragon.' lands on the cut, so the cut is placed just before it."},
+    {"type": "card", "dur": 2.4, "text": "IN THE CITY, A FRIEND."},
+    {"type": "clip", "start": 184.4, "dur": 3.2, "note": "Rooftop, her face. Tone shifts warm."},
+    {"type": "clip", "start": 189.8, "dur": 2.9, "note": "Smile. Held a beat longer than the others."},
+    {"type": "clip", "start": 211.8, "dur": 2.8, "note": "Her hand and the dragon. The emotional anchor of the first half."},
+    {"type": "clip", "start": 312.6, "dur": 2.9, "note": "Sunset, her face lit as the flight begins. Starts on her, not on the empty sky the shot before it opens with."},
+    {"type": "clip", "start": 328.2, "dur": 2.6, "note": "The dragon in flight. Picture-only, the score carries it."},
+    {"type": "clip", "start": 339.3, "dur": 2.8, "note": "Wide of the rooftops at sunset, the last warm image before the turn."},
+    {"type": "card", "dur": 2.2, "text": "AND THEN, NOTHING."},
+    {"type": "clip", "start": 555.2, "dur": 7.0, "note": "Cave, her shout, flame. One continuous source take; the cut to flame at 559.7 is the film's own."},
+    {"type": "clip", "start": 598.1, "dur": 0.9, "note": "Eye of the beast. A short cut, one second, to jolt."},
+    {"type": "clip", "start": 599.0, "dur": 2.6, "note": "Her face, the blue crystal. Quiet after the noise."},
+    {"type": "clip", "start": 700.3, "dur": 4.0, "note": "Last picture: her head bowed among the roots. Held long so the title can arrive on the score."},
+    {"type": "title", "dur": 5.0}
+  ],
+  "vertical": [
+    {"start": 62.2, "dur": 2.4, "vx": 0.55, "head": "A hunter, alone."},
+    {"start": 184.4, "dur": 3.0, "vx": 0.50, "head": "Then a friend."},
+    {"start": 211.8, "dur": 2.6, "vx": 0.50, "head": "Small. Loyal. Hers."},
+    {"start": 312.6, "dur": 3.0, "vx": 0.62, "head": "Everything felt possible."},
+    {"start": 328.2, "dur": 2.4, "vx": 0.50, "head": ""},
+    {"start": 555.2, "dur": 6.4, "vx": 0.50, "head": "Until it wasn't."},
+    {"start": 599.0, "dur": 2.6, "vx": 0.62, "head": "She keeps looking."},
+    {"start": 700.3, "dur": 3.6, "vx": 0.50, "head": ""},
+    {"type": "title", "dur": 3.4}
+  ]
+}
